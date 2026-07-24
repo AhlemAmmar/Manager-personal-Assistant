@@ -2,3 +2,7 @@ langchain
 langchain-openrouter
 python-dotenv
 streamlit 
+jira
+google-api-python-client
+google-auth-oauthlib
+google-auth-httplib2
